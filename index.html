@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hot Chili Family Restaurant</title>
+<link rel="icon" href="img/logo.svg">
+<meta name="claude:search" content="Website for Hot Chili Family Restaurant, an Indian, Chinese and tandoori restaurant with free home delivery. Visitors see signature dishes with photos, browse the full menu by category with veg and non-veg filters and rupee prices, and call to order for free home delivery. It looks like a dark premium food landing page with golden yellow buttons, script accent words and scrolling marquee strips.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Yellowtail&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0b0b;--bg2:#141414;--card:#1b1b1b;--line:#2e2e2e;--ink:#fbf7f2;--mut:#a6a6a6;--y:#f6b21f;--y2:#ffcf4a;--red:#e5232b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Outfit,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{margin:0;line-height:1.05;font-weight:800;letter-spacing:-.01em}
+h2{font-size:clamp(32px,4.6vw,50px)}
+.sc{font-family:Yellowtail,cursive;font-weight:400;color:var(--y);letter-spacing:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.eb{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--mut);margin-bottom:12px}
+.eb::after{content:"";width:28px;height:2px;background:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font:700 15px Outfit,sans-serif;border:1.5px solid transparent;cursor:pointer;text-decoration:none;color:inherit;transition:transform .2s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.by{background:var(--y);color:#1a1206;box-shadow:0 8px 28px -8px rgba(246,181,30,.6)}
+.bo{border-color:#4d4d4d;background:rgba(255,255,255,.03)}
+button{font-family:inherit;color:inherit}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--y2);outline-offset:3px}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+.view{display:none}.view.on{display:block}
+.note{font-size:13px;color:var(--mut)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+
+
+<style>
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:var(--y);z-index:60}
+.top{background:#000000;font-size:13px;color:var(--mut)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;min-height:36px;gap:12px;flex-wrap:wrap}
+.top b{color:var(--y)}
+@media(max-width:640px){.top .halal{display:none}.top .wrap{justify-content:center;font-size:12px}}
+.halal{display:flex;align-items:center;gap:8px;color:var(--ink)}
+.halal i{width:8px;height:8px;border-radius:50%;background:#2ecc71;box-shadow:0 0 0 4px rgba(46,204,113,.18)}
+header{position:sticky;top:0;z-index:50;transition:padding .3s}
+.hb{display:flex;align-items:center;justify-content:space-between;gap:14px;height:78px;max-width:1240px;margin:0 auto;padding:0 20px;transition:all .35s}
+header.s{padding-top:10px}
+header.s .hb{height:62px;max-width:1080px;background:rgba(18,18,18,.9);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:999px;box-shadow:0 18px 40px -18px #000}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);cursor:pointer;background:none;border:0;padding:0;text-align:left}
+.logo .lg{width:66px;height:66px;flex:none;transition:all .3s;filter:drop-shadow(0 6px 14px rgba(0,0,0,.4))}
+header.s .logo .lg{width:50px;height:50px}
+@media(max-width:520px){.logo .lt{display:none}}
+.logo b{display:block;font-size:21px;font-weight:900;line-height:1;letter-spacing:.02em}
+.logo .sc{display:block;font-size:15px;line-height:1.1}
+header.s .logo .sc{display:none}
+.pills{display:flex;gap:2px;background:rgba(255,255,255,.04);border:1px solid var(--line);padding:4px;border-radius:999px}
+.pills a{padding:8px 15px;border-radius:999px;font-size:14px;font-weight:600;text-decoration:none;color:#d8d8d8;cursor:pointer}
+.pills a:hover{color:#fff}
+.pills a.on{background:var(--y);color:#1a1206}
+.ha{display:flex;align-items:center;gap:8px}
+.ha .by{min-height:42px;padding:0 18px}
+.ib{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:none;display:grid;place-items:center;cursor:pointer}
+#mb{display:none}
+@media(max-width:1000px){.pills{position:fixed;inset:78px 12px auto;flex-direction:column;border-radius:20px;background:#141414;padding:10px;display:none}.pills.open{display:flex}.pills a{padding:12px 16px}#mb{display:grid}header.s .pills{top:80px}}
+@media(max-width:520px){.ha .by span{display:none}.ha .by{padding:0 14px}}
+</style>
+<div id="prog"></div>
+<div class="top"><div class="wrap"><span class="halal"><i></i>Halal certified · Indian · Chinese · Tandoori</span><span>Free home delivery · <b>95005 14830</b> / <b>95004 23103</b></span></div></div>
+<header id="hd">
+ <div class="hb">
+  <button class="logo" data-go="home" aria-label="Hot Chili home"><img class="lg" src="img/logo.svg" alt="Hot Chili Restaurant logo"><span class="lt"><b>HOT CHILI</b><span class="sc">Family Restaurant</span></span></button>
+  <nav class="pills" id="pills" aria-label="Main">
+   <a data-go="home" class="on">Home</a><a data-go="menu">Menu</a><a data-go="home#meals">Meals</a><a data-go="home#story">About</a><a data-go="contact">Contact</a>
+  </nav>
+  <div class="ha">
+   <a class="btn by" href="tel:+919500514830"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>Call to Order</span></a>
+   <button class="ib" id="mb" aria-label="Open menu" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2"/></svg></button>
+  </div>
+ </div>
+</header>
+
+<main>
+<section class="view on" id="v-home">
+
+<style>
+.hero{position:relative;overflow:hidden;margin-top:-78px;padding-top:78px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:30px;align-items:center;min-height:min(86vh,740px);padding-block:50px 70px}
+.hero::before{content:"";position:absolute;right:-10%;top:10%;width:60%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(226,55,43,.28),transparent 65%)}
+.hero h1{font-size:clamp(34px,4.8vw,68px);line-height:1.02}
+.hero h1 .l2{display:block;margin-top:4px;white-space:nowrap}
+@media(max-width:700px){.hero h1{font-size:min(9.6vw,52px)}}
+#rw{display:inline-block;font-size:1.25em;line-height:.8;transition:opacity .4s,transform .4s;position:relative;top:.08em}
+#rw.out{opacity:0;transform:translateY(20px) rotate(-4deg)}
+.heart{display:inline-block;width:.42em;vertical-align:top;margin-left:4px;animation:beat 1.4s infinite}
+.hero p{max-width:30em;color:#d0d0d0;font-size:18px;margin:22px 0 30px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.ft{display:flex;gap:30px;margin-top:38px;flex-wrap:wrap}
+.ft div{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--mut);line-height:1.25}
+.ft svg{color:var(--y)}
+.hp{position:relative;justify-self:center;width:min(100%,470px);aspect-ratio:1}
+.hp .ring{position:absolute;inset:0;border-radius:50%;border:2px dashed rgba(246,181,30,.45);animation:spin 40s linear infinite}
+.hp .ph1{position:absolute;inset:6%;border-radius:50%;overflow:hidden;box-shadow:0 40px 80px -20px #000,0 0 0 10px #1b1b1b}
+.hp .ph1 img{width:100%;height:100%;object-fit:cover;transform:scale(1.04);animation:zoom 14s ease-in-out infinite alternate}
+.hp .ph2{position:absolute;width:34%;aspect-ratio:1;border-radius:50%;overflow:hidden;left:-6%;bottom:2%;box-shadow:0 0 0 6px var(--bg),0 20px 40px -10px #000;animation:bob 5s ease-in-out infinite}
+.hp .ph2 img{width:100%;height:100%;object-fit:cover;transform:scale(1.2)}
+.badge{position:absolute;right:-2%;bottom:6%;width:118px;height:118px;z-index:2}
+.badge svg{animation:spin 14s linear infinite}
+.badge b{position:absolute;inset:33px;border-radius:50%;background:var(--y);display:grid;place-items:center;color:#1a1206;font:900 12px Outfit;text-align:center;line-height:1.05}
+.hnote{position:absolute;right:2%;top:2%;font:600 25px Caveat,cursive;color:#ececec;transform:rotate(-8deg);text-align:right;line-height:1.1;z-index:2}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes beat{50%{transform:scale(1.2)}}
+@keyframes bob{50%{transform:translateY(-10px)}}
+@keyframes zoom{to{transform:scale(1.14)}}
+@media(max-width:700px){.hero .wrap{grid-template-columns:1fr;min-height:0;padding-top:24px;gap:22px}.hp{width:min(80%,360px);order:-1}.hnote{display:none}.badge{width:96px;height:96px;right:-4%}.badge b{inset:27px;font-size:10px}.hero p{font-size:16.5px}.ft{gap:22px}}
+@media(min-width:701px) and (max-width:1000px){.hero .wrap{min-height:0;padding-block:40px 60px}.hnote{font-size:20px}}
+</style>
+<div class="hero">
+ <div class="wrap">
+  <div>
+   <div class="eb rv" style="letter-spacing:.3em">Indian <span style="color:var(--y)">•</span> Chinese <span style="color:var(--y)">•</span> Tandoori</div>
+   <h1 class="rv">Family Food<span class="l2">Made with <span class="sc" id="rw">Spice</span><svg class="heart" viewBox="0 0 24 24" fill="none" stroke="#f6b51e" stroke-width="2"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg></span></h1>
+   <p class="rv">Smoky tandoori and grill chicken, Chettinadu masalas, thokku biriyani and wok-tossed noodles, cooked fresh at Hot Chili in Villianur, with free home delivery to your door.</p>
+   <div class="ctas rv hctas"><a class="btn by" data-go="menu">View Full Menu <span class="ar" aria-hidden="true">→</span></a><a class="btn bo" href="tel:+919500514830"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call<span class="cn">&nbsp;95005 14830</span></a></div>
+   <div class="ft rv">
+    <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>Halal<br>Certified</div>
+    <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M6 17l4-8h5l3 8M12 9l-1-4H8"/></svg>Free Home<br>Delivery</div>
+    <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3c3 4-2 5 0 9 1 2 4 1 4-2 2 3 2 9-4 11-6-2-6-8-3-11 0 2 1 3 2 3-1-4 1-7 1-10z"/></svg>Tandoor<br>&amp; Grill</div>
+   </div>
+  </div>
+  <div class="hp rv">
+   <div class="ring"></div>
+   <div class="ph1"><img src="img/grill.jpg" alt="Tandoori chicken on a sizzling plate with onion rings and lime"></div>
+   <div class="ph2"><img src="img/naanred.jpg" alt="Naan with chicken masala"></div>
+   <div class="hnote">Hot off the<br>tandoor ↙</div>
+   <div class="badge" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="cp" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><text font-size="11.5" font-weight="700" letter-spacing="3.4" fill="#f7f1ea" font-family="Outfit"><textPath href="#cp">EAT • TREAT • REPEAT • HOT CHILI •</textPath></text></svg><b>100%<br>HALAL</b></div>
+  </div>
+ </div>
+</div>
+
+<style>
+.mq{position:relative;height:150px;margin:0 0 20px;overflow:hidden}
+.strip{position:absolute;left:-5%;width:110%;white-space:nowrap;overflow:hidden;padding:13px 0}
+.strip div{display:inline-flex;gap:28px;align-items:center;animation:mq 36s linear infinite}
+.strip span{font-weight:800;font-size:19px;text-transform:uppercase;letter-spacing:.04em}
+.strip i{font-style:normal;opacity:.6}
+.s1{background:var(--y);color:#1a1206;transform:rotate(-3deg);top:28px;z-index:2}
+.s2{background:#202020;color:var(--y);transform:rotate(2deg);top:70px}
+.s2 span{font:400 24px Yellowtail,cursive;text-transform:none;letter-spacing:0}
+.s2 div{animation-direction:reverse}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="mq" aria-hidden="true"><div class="strip s1"><div id="m1"></div></div><div class="strip s2"><div id="m2"></div></div></div>
+
+<style>
+.sec{padding:80px 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:30px}
+.sh p{color:var(--mut);margin:10px 0 0;max-width:34em}
+.arrows{display:flex;gap:8px}
+.arrows button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--card);cursor:pointer;display:grid;place-items:center;padding:0;line-height:0}.arrows svg{display:block}
+.arrows button:hover{background:var(--y);color:#1a1206}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 18px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.pc{flex:0 0 min(78vw,285px);scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:12px;transition:transform .3s,border-color .3s}
+.pc:hover{transform:translateY(-6px);border-color:#f6b51e}
+.ph{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:4/3;background:#1b1b1b}
+.ph img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform .6s}
+.pc:hover .ph img{transform:scale(1.16)}
+.tag{position:absolute;top:10px;left:10px;font-size:11px;font-weight:800;padding:4px 10px;border-radius:999px;background:var(--red);color:#fff;text-transform:uppercase;letter-spacing:.05em}
+.vd{display:inline-grid;flex:none;width:18px;height:18px;background:#fff;border:2px solid #2e9e4f;border-radius:3px;place-items:center}
+.vd::after{content:"";width:8px;height:8px;border-radius:50%;background:#2e9e4f}
+.vd.n{border-color:#c0392b}.vd.n::after{background:#c0392b;border-radius:0;clip-path:polygon(50% 0,100% 100%,0 100%)}
+.ph .vd{position:absolute;top:10px;right:10px}
+.pc h3{font-size:19px;margin:14px 4px 4px}
+.pc p{font-size:13.5px;color:var(--mut);margin:0 4px 12px;line-height:1.45;min-height:3.9em}
+.pr{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 4px 4px;border-top:1px solid var(--line);padding-top:12px}
+.pr b{font-size:22px;color:var(--y)}
+.pr small{font-size:12px;color:var(--mut)}
+</style>
+<section class="sec" id="popular">
+ <div class="wrap">
+  <div class="sh rv"><div><div class="eb">Our specials</div><h2>Popular Menu</h2><p>The plates our regulars keep coming back for, straight from the tandoor, the grill and the kadai.</p></div><div class="arrows"><button data-r="-1" aria-label="Previous dishes"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button data-r="1" aria-label="Next dishes"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div></div>
+  <div class="rail" id="poprail"></div>
+ </div>
+</section>
+
+<style>
+.chef{margin:0 auto;max-width:1200px;padding:0 20px}
+.cbox{position:relative;border-radius:32px;background:radial-gradient(circle at 80% 50%,rgba(226,55,43,.38),transparent 55%),linear-gradient(120deg,#151515,#161616);border:1px solid #333333;padding:clamp(28px,5vw,60px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:30px;align-items:center;overflow:hidden}
+.cbox .sc{font-size:clamp(34px,4vw,48px)}
+.cbox h3{font-size:clamp(28px,3.6vw,42px);margin:6px 0 12px}
+.cbox p{color:#d0d0d0;max-width:28em;margin:0 0 18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chips span{font-size:13px;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--line)}
+.sizes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:22px;max-width:380px}
+.sizes div{background:rgba(0,0,0,.3);border:1px solid #3a3a3a;border-radius:16px;padding:10px 16px;text-align:center}
+.sizes small{display:block;font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.1em}
+.sizes b{font-size:22px;color:var(--y)}
+.plate{position:relative;justify-self:center;width:min(100%,360px);aspect-ratio:1}
+.plate .pi{width:100%;height:100%;border-radius:50%;overflow:hidden;box-shadow:0 0 0 10px #1b1b1b,0 30px 60px -10px #000;animation:spin 50s linear infinite}
+.plate .pi img{width:100%;height:100%;object-fit:cover;transform:scale(1.2)}
+.plate .st{position:absolute;top:0;right:2%;width:88px;height:88px;border-radius:50%;background:var(--y);color:#1a1206;display:grid;place-items:center;text-align:center;font:800 13px/1.1 Outfit;transform:rotate(12deg)}
+.flt{position:absolute;font-size:12px;font-weight:700;background:#202020;border:1px solid var(--line);padding:6px 12px;border-radius:999px;animation:bob 4s ease-in-out infinite}
+@media(max-width:640px){.cbox{grid-template-columns:1fr}.plate{order:-1;width:min(72%,260px)}.sizes b{font-size:18px}.sizes div{padding:8px 6px}.cbox .btn{width:100%}}
+</style>
+<section class="chef rv">
+ <div class="cbox">
+  <div>
+   <span class="sc">Chef's Special</span>
+   <h3>Tandoori Chicken</h3>
+   <p>Chicken marinated in yogurt and red masala, roasted over the tandoor until smoky and charred, served with onion rings, lime and mint.</p>
+   <div class="chips"><span>Tandoor roasted</span><span>Halal</span><span>Serves the family</span></div>
+   <div class="sizes"><div><small>Quarter</small><b>Rs. 120</b></div><div><small>Half</small><b>Rs. 240</b></div><div><small>Full</small><b>Rs. 450</b></div></div>
+   <a class="btn by" href="tel:+919500514830">Call to Order · 95005 14830</a>
+  </div>
+  <div class="plate"><div class="pi"><img src="img/grill.jpg" alt="Tandoori chicken platter" loading="lazy"></div><div class="st">Chef's<br>pick</div><span class="flt" style="left:-4%;bottom:20%">Smoky</span><span class="flt" style="right:2%;bottom:4%;animation-delay:1s">Juicy</span></div>
+ </div>
+</section>
+
+<style>
+.cats{display:flex;gap:22px;overflow-x:auto;padding:10px 4px 20px;justify-content:center;scrollbar-width:none}
+.cat{flex:none;width:112px;text-align:center;background:none;border:0;cursor:pointer;padding:0}
+.cat .ci{width:104px;height:104px;margin:0 auto 12px;border-radius:50%;border:3px solid transparent;padding:4px;transition:border-color .3s,transform .3s}
+.cat:hover .ci{border-color:var(--y);transform:translateY(-6px)}
+.cat .ci>*{width:100%;height:100%;border-radius:50%;overflow:hidden;display:grid;place-items:center}
+.cat img{width:100%;height:100%;object-fit:cover;transform:scale(1.1)}
+.cat .ico{background:#202020;color:var(--y)}
+.cat b{display:block;font-size:14px;line-height:1.2}
+.cat:hover b{color:var(--y)}
+.ctr{text-align:center}
+.ctr .eb{justify-content:center}.ctr .eb::before{content:"";width:28px;height:2px;background:var(--y)}
+@media(max-width:1100px){.cats{justify-content:flex-start}}
+</style>
+<section class="sec">
+ <div class="wrap">
+  <div class="ctr rv" style="margin-bottom:30px"><div class="eb">What are you craving?</div><h2>Explore by <span class="sc">Craving</span></h2></div>
+  <div class="cats rv" id="cats"></div>
+ </div>
+</section>
+
+<style>
+.steps{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;margin-top:40px}
+.steps>svg{position:absolute;top:10px;left:16%;width:68%;height:70px;overflow:visible}
+.steps>svg path{stroke-dasharray:1000;stroke-dashoffset:1000;transition:stroke-dashoffset 2.2s ease}
+.steps.in>svg path{stroke-dashoffset:0}
+.step{text-align:center;position:relative}
+.step .sq{width:76px;height:76px;margin:0 auto 18px;border-radius:22px;background:var(--y);color:#1a1206;display:grid;place-items:center;transform:rotate(-6deg);box-shadow:0 12px 30px -10px rgba(246,181,30,.6)}
+.step:nth-child(3) .sq{transform:rotate(6deg)}
+.step h3{font-size:20px;margin-bottom:6px}
+.step p{color:var(--mut);font-size:14.5px;max-width:20em;margin:0 auto}
+@media(max-width:700px){.steps{grid-template-columns:1fr}.steps>svg{display:none}}
+</style>
+<section class="sec">
+ <div class="wrap">
+  <div class="ctr rv"><div class="eb">How it works</div><h2>From the <span class="sc">Tandoor</span> to Your Door</h2></div>
+  <div class="steps rv">
+   <svg viewBox="0 0 600 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C100 -10 200 90 300 40 S500 -10 600 40" fill="none" stroke="#f6b51e" stroke-width="2.5"/></svg>
+   <div class="step"><div class="sq"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></div><h3>Call Your Order</h3><p>Pick from the menu and call 95005 14830 or 95004 23103.</p></div>
+   <div class="step"><div class="sq"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3c3 4-2 5 0 9 1 2 4 1 4-2 2 3 2 9-4 11-6-2-6-8-3-11 0 2 1 3 2 3-1-4 1-7 1-10z"/></svg></div><h3>We Cook It Fresh</h3><p>Every dish is made to order in our kitchen, tandoor and wok.</p></div>
+   <div class="step"><div class="sq"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M6 17l4-8h5l3 8M12 9l-1-4H8"/></svg></div><h3>Free Home Delivery</h3><p>Packed hot and delivered to your door at no extra charge.</p></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.dl{max-width:1200px;margin:0 auto;padding-inline:20px}
+.dbox{background:linear-gradient(110deg,#d0222c,#8f1119);border-radius:32px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);overflow:hidden;border:1px solid #e2463e}
+.dbox>div:first-child{padding:clamp(28px,5vw,60px)}
+.dbox h2 .sc{display:block;font-size:1.1em;margin-bottom:4px}
+.dbox p{color:#ffe1dc;max-width:26em;margin:14px 0 22px}
+.phones{display:flex;flex-direction:column;gap:6px;margin-bottom:24px;font-size:22px;font-weight:800}
+.phones a{text-decoration:none;color:#fff}.phones a:hover{color:var(--y)}
+.dart{position:relative;min-height:320px}
+.dart img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.dart::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#8f1119,transparent 40%);z-index:1}
+@media(max-width:640px){.dbox{grid-template-columns:1fr}.dart{min-height:0;height:230px;order:-1}.dart::before{background:linear-gradient(0deg,#8f1119,transparent 45%)}}
+</style>
+<section class="sec dl">
+ <div class="dbox rv">
+  <div>
+   <div class="eb" style="color:#ffd0c8">Free home delivery</div>
+   <h2><span class="sc">Crave It?</span>We'll Deliver It!</h2>
+   <p>Call us and get your Hot Chili favourites hot and fresh at your door, with free home delivery.</p>
+   <div class="phones"><a href="tel:+919500514830">95005 14830</a><a href="tel:+919500423103">95004 23103</a></div>
+   <div class="ctas"><a class="btn by" href="tel:+919500514830">Call Now</a><a class="btn bo" style="border-color:#ffb3a8" data-go="menu">See the Menu</a></div>
+  </div>
+  <div class="dart"><img src="img/naancurry.jpg" alt="Naan with paneer masala" loading="lazy"></div>
+ </div>
+</section>
+
+<style>
+.promise{padding:110px 0 70px}
+.promise h2{font-size:clamp(30px,4.8vw,58px);line-height:1.12;max-width:20em}
+.promise .w{opacity:.16;transition:opacity .25s}.promise .w.on{opacity:1}
+.promise .sc{font-size:1.1em}
+</style>
+<section class="promise">
+ <div class="wrap">
+  <div class="eb">Our promise</div>
+  <h2 id="ptext">We don't just cook food — we serve <span class="sc">memories,</span> roasted <span class="sc">spice</span> and the smoky aroma of the <span class="sc">tandoor</span> on every family table.</h2>
+ </div>
+</section>
+
+<style>
+.offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
+.off{position:relative;border-radius:24px;padding:26px;background:linear-gradient(135deg,#202020,#151515);border:1.5px dashed #5b4626;overflow:hidden}
+.off::before,.off::after{content:"";position:absolute;top:58%;width:26px;height:26px;border-radius:50%;background:var(--bg)}
+.off::before{left:-14px}.off::after{right:-14px}
+.off .k{display:inline-block;font-size:11px;font-weight:800;padding:4px 10px;border-radius:999px;background:var(--y);color:#1a1206;text-transform:uppercase;letter-spacing:.06em}
+.off h3{font-size:22px;margin:14px 0 6px}
+.off p{color:var(--mut);font-size:14px;margin:0 0 18px;min-height:4.4em}
+.off .row{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid var(--line);padding-top:16px}
+.off .row b{font-size:28px;color:var(--y)}
+.off .btn{min-height:40px;padding:0 16px;font-size:13px}
+</style>
+<section class="sec" id="meals" style="padding-top:20px">
+ <div class="wrap">
+  <div class="rv" style="margin-bottom:28px"><div class="eb">Value for family</div><h2>Meals &amp; Deals</h2></div>
+  <div class="offers rv">
+   <div class="off"><span class="k">Full meals</span><h3>Non Veg Meals</h3><p>Rice, fish curry, chicken curry, sambar, rasam, butter milk and a boiled egg.</p><div class="row"><b>Rs. 100</b><a class="btn by" href="tel:+919500514830">Call to order</a></div></div>
+   <div class="off"><span class="k">Special</span><h3>Special Non Veg Meals</h3><p>Everything in our non veg meals, plus a crispy fish fry on the side.</p><div class="row"><b>Rs. 140</b><a class="btn by" href="tel:+919500514830">Call to order</a></div></div>
+   <div class="off"><span class="k">Every day</span><h3>Free Home Delivery</h3><p>Order any dish from the menu by phone and we deliver it to your home free.</p><div class="row"><b>Free</b><a class="btn by" href="tel:+919500423103">95004 23103</a></div></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:50px;align-items:center}
+.simg{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:5/4}
+.simg img{width:100%;height:100%;object-fit:cover;transform:scale(1.06)}
+.simg .tagb{position:absolute;left:16px;bottom:16px;background:rgba(10,10,10,.85);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:16px;padding:12px 16px;font-size:14px}
+.simg .tagb b{color:var(--y)}
+.story p{color:#d0d0d0;margin:16px 0}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0}
+.nums div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
+.nums b{display:block;font-size:28px;color:var(--y)}
+.nums span{font-size:13px;color:var(--mut)}
+@media(max-width:700px){.story{grid-template-columns:1fr;gap:30px}.simg{aspect-ratio:16/11}.nums b{font-size:22px}}
+</style>
+<section class="sec" id="story">
+ <div class="wrap story">
+  <div class="simg rv"><img src="img/naanred.jpg" alt="Butter naan with chicken masala" loading="lazy"><div class="tagb"><b>உயர்தர சைவ - அசைவ உணவகம்</b><br>Quality veg &amp; non-veg restaurant</div></div>
+  <div class="rv">
+   <div class="eb">Our story</div>
+   <h2>Straight from the <span class="sc">Kitchen</span> to Your Table</h2>
+   <p>Hot Chili is a family restaurant on Villupuram Main Road in Villianur, serving Indian, Chinese and tandoori food under one roof: from Chettinadu and pepper masalas to biriyani, fried rice, noodles, naan and grill chicken.</p>
+   <p>Come in with the whole family, or call us and we'll bring it home to you for free.</p>
+   <div class="nums"><div><b id="dishcount">100+</b><span>Dishes on the menu</span></div><div><b>Halal</b><span>Certified kitchen</span></div><div><b>Free</b><span>Home delivery</span></div></div>
+   <a class="btn bo" data-go="menu">See Our Menu →</a>
+  </div>
+ </div>
+</section>
+
+<style>
+.board{position:relative;height:440px;margin-top:20px}
+.pol{position:absolute;width:clamp(150px,18vw,210px);background:#f8f4ec;padding:10px 10px 38px;border-radius:4px;box-shadow:0 20px 40px -12px rgba(0,0,0,.7);cursor:grab;user-select:none}
+.pol:active{cursor:grabbing}
+.pol::before{content:"";position:absolute;top:-12px;left:50%;width:62px;height:24px;transform:translateX(-50%) rotate(-3deg);background:rgba(246,181,30,.85)}
+.pol .pi{aspect-ratio:1;overflow:hidden}
+.pol img{width:100%;height:100%;object-fit:cover;transform:scale(1.15);pointer-events:none}
+.pol span{position:absolute;left:0;right:0;bottom:8px;text-align:center;font:600 21px Caveat,cursive;color:#3a2e22}
+.drag{position:absolute;right:4%;top:-10px;font:600 22px Caveat,cursive;color:var(--mut);transform:rotate(-6deg)}
+@media(max-width:700px){.board{height:780px}.pol{width:46%;cursor:default}}
+@media(hover:none){.drag{display:none}.pol{cursor:default}}
+</style>
+<section class="sec">
+ <div class="wrap">
+  <div class="rv"><div class="eb">Moments</div><h2>Life at <span class="sc">Hot Chili</span></h2><p style="color:var(--mut);margin:10px 0 0">Spice, smoke and second helpings: a few plates from our kitchen.</p></div>
+  <div class="board" id="board"><span class="drag">drag us around ↷</span></div>
+ </div>
+</section>
+
+<style>
+.revs{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 2px 14px;scrollbar-width:none}.revs::-webkit-scrollbar{display:none}
+.revs .rc{flex:0 0 min(86vw,370px);scroll-snap-align:start}
+.dots{display:flex;justify-content:center;gap:8px;margin-top:8px}.dots button{width:10px;height:10px;border-radius:999px;border:0;background:#3a3a3a;cursor:pointer;padding:0;transition:width .3s,background .3s}.dots button[aria-current=true]{width:28px;background:var(--y)}
+.dots button::before{content:"";display:block;width:44px;height:44px;margin:-17px}
+.rc{background:var(--card);border:1px dashed #3a3a3a;border-radius:22px;padding:22px}
+.rc b{color:var(--y);letter-spacing:2px}
+.rc p{color:var(--mut);margin:10px 0 16px;font-size:15px}
+.who{display:flex;gap:12px;align-items:center}
+.who i{width:40px;height:40px;border-radius:50%;background:var(--y);color:#1a1206;display:grid;place-items:center;font-style:normal;font-weight:800}
+.perks{display:flex;flex-wrap:wrap;justify-content:space-around;gap:16px;margin-top:30px;background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:16px 26px;font-size:14px;font-weight:600}
+.perks span{display:flex;align-items:center;gap:8px}
+.perks svg{color:var(--y)}
+@media(max-width:600px){.perks{border-radius:24px}}
+</style>
+<section class="sec">
+ <div class="wrap">
+  <div class="sh rv"><div><div class="eb">Guest experiences</div><h2>What Our Diners Say</h2></div><div class="arrows" id="rarr"><button data-r="-1" aria-label="Previous review"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button data-r="1" aria-label="Next review"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div></div>
+  <div class="revs rv" id="revs" aria-roledescription="carousel"></div><div class="dots" id="rdots"></div>
+  <div class="perks rv">
+   <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/></svg>Halal certified</span>
+   <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3c3 4-2 5 0 9 1 2 4 1 4-2 2 3 2 9-4 11-6-2-6-8-3-11"/></svg>Tandoor &amp; grill</span>
+   <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20c0-4 3-6 6-6s6 2 6 6M15 20c0-3 1-5 4-5s3 2 3 5"/></svg>Family restaurant</span>
+   <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M6 17l4-8h5l3 8"/></svg>Free home delivery</span>
+  </div>
+ </div>
+</section>
+</section>
+
+<section class="view" id="v-contact">
+<style>
+.cm{max-width:1240px;margin:0 auto;padding:80px 20px 100px}
+.ctop2{text-align:center;margin-bottom:50px}
+.csplit{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:stretch}
+.mapbox{display:flex;flex-direction:column;gap:14px}
+.cm h1{font-size:clamp(42px,7vw,72px)}
+.ctop2 p{color:var(--mut);margin:14px auto 0;max-width:30em}
+.cl{list-style:none;padding:0;margin:0;text-align:left;align-self:center}
+.cl li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;padding:18px 0;border-top:1px solid var(--line)}
+.cl li:last-child{border-bottom:1px solid var(--line)}
+.cl .k{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);font-weight:700;padding-top:4px}
+.cl .v{font-size:19px;line-height:1.5}
+.cl .v a{color:var(--ink);text-decoration:none;border-bottom:1px solid transparent}
+.cl .v a:hover{color:var(--y);border-color:var(--y)}
+.cl .v small{display:block;font-size:14px;color:var(--mut)}
+.hs{display:inline-flex;align-items:center;gap:8px;margin-top:6px;font-size:13px;font-weight:700;color:#5fe39a}
+.hs i{width:8px;height:8px;border-radius:50%;background:#2ecc71;box-shadow:0 0 0 4px rgba(46,204,113,.2)}
+.hs.cl2{color:#ff7a72}.hs.cl2 i{background:var(--red);box-shadow:0 0 0 4px rgba(229,35,43,.22)}
+.smap{position:relative;flex:1;min-height:440px;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#151515}
+.smap iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:2;background:#151515}
+.smap.live .pin{display:none}
+.smap svg{position:absolute;inset:0;width:100%;height:100%}
+.pin{position:absolute;left:52%;top:46%;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center}
+.pin b{background:var(--y);color:#1a1206;font-size:12px;font-weight:800;padding:5px 10px;border-radius:999px;white-space:nowrap}
+.pin svg{position:static;width:34px;height:40px;margin-top:-2px}
+.mlinks{display:flex;gap:22px;font-size:15px;font-weight:600;flex-wrap:wrap}
+.mlinks a{color:var(--y);text-decoration:none}
+.mlinks a:hover{text-decoration:underline}
+@media(max-width:860px){.csplit{grid-template-columns:1fr;gap:36px}.smap{min-height:300px}}
+@media(max-width:480px){.cm{padding:56px 20px 80px}.cl li{grid-template-columns:1fr;gap:4px}.cl .k{padding:0}.smap{min-height:260px}}
+</style>
+<div class="cm">
+ <div class="ctop2"><h1>Contact <span class="sc">Us</span></h1>
+ <p>Call or WhatsApp to order. Free home delivery around Villianur.</p></div>
+ <div class="csplit">
+  <div class="mapbox">
+  <div class="smap" id="smap" role="img" aria-label="Map showing Hot Chili on Villupuram Main Road, Villianur"><svg viewBox="0 0 800 550" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+     <rect width="800" height="550" fill="#161616"/>
+     <g fill="#1d1d1d"><rect x="30" y="30" width="150" height="110" rx="8"/><rect x="210" y="30" width="170" height="110" rx="8"/><rect x="30" y="170" width="150" height="140" rx="8"/><rect x="210" y="170" width="90" height="140" rx="8"/><rect x="470" y="30" width="130" height="120" rx="8"/><rect x="630" y="30" width="150" height="120" rx="8"/><rect x="470" y="320" width="110" height="100" rx="8"/><rect x="610" y="320" width="170" height="100" rx="8"/><rect x="30" y="350" width="150" height="170" rx="8"/><rect x="210" y="350" width="170" height="170" rx="8"/><rect x="470" y="450" width="310" height="90" rx="8"/><rect x="330" y="30" width="100" height="110" rx="8"/></g>
+     <rect x="320" y="175" width="120" height="135" rx="10" fill="#1f2a1f"/><text x="380" y="248" text-anchor="middle" font-family="Outfit" font-size="13" fill="#4f6f4f">Park</text>
+     <path d="M0 330 C200 320 360 300 800 270" stroke="#3a3a3a" stroke-width="34" fill="none"/>
+     <path d="M0 330 C200 320 360 300 800 270" stroke="#f6b21f" stroke-width="2" stroke-dasharray="14 12" fill="none" opacity=".6"/>
+     <path d="M440 0 L455 550" stroke="#2c2c2c" stroke-width="20"/>
+     <path d="M195 0 L200 550" stroke="#262626" stroke-width="14"/>
+     <path d="M0 155 L800 160" stroke="#262626" stroke-width="12"/>
+     <path d="M600 160 L620 550" stroke="#262626" stroke-width="12"/>
+     <text x="90" y="318" font-family="Outfit" font-weight="700" font-size="15" fill="#9a9a9a" transform="rotate(-2 90 318)">Villupuram Main Road</text>
+     <text x="640" y="212" font-family="Outfit" font-weight="600" font-size="14" fill="#7a7a7a">Kannagi Nagar</text>
+     <text x="60" y="455" font-family="Outfit" font-weight="600" font-size="14" fill="#6a6a6a">Villianur</text>
+     <text x="745" y="290" font-family="Outfit" font-size="12" fill="#6a6a6a" text-anchor="end">→ Puducherry</text>
+     <text x="40" y="355" font-family="Outfit" font-size="12" fill="#6a6a6a">← Villupuram</text>
+     <circle cx="416" cy="280" r="60" fill="rgba(246,178,31,.08)"/><circle cx="416" cy="280" r="30" fill="rgba(246,178,31,.12)"/>
+    </svg><div class="pin"><b>Hot Chili</b><svg viewBox="0 0 44 52"><path d="M22 50s18-16 18-30A18 18 0 0 0 4 20c0 14 18 30 18 30z" fill="#e5232b" stroke="#fff" stroke-width="3"/><circle cx="22" cy="20" r="7" fill="#fff"/></svg></div></div>
+ <div class="mlinks"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Hot+Chili+Family+Restaurant+Villupuram+Main+Road+Villianur+Puducherry" target="_blank" rel="noopener">Get directions ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Hot+Chili+Family+Restaurant+Villupuram+Main+Road+Villianur+Puducherry" target="_blank" rel="noopener">Open in Google Maps ↗</a></div>
+  </div>
+ <ul class="cl">
+  <li><span class="k">Call</span><span class="v"><a href="tel:+919500514830">95005 14830</a><br><a href="tel:+919500423103">95004 23103</a></span></li>
+  <li><span class="k">WhatsApp</span><span class="v"><a href="https://wa.me/919500514830?text=Hi%20Hot%20Chili%2C%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener">95005 14830</a></span></li>
+  <li><span class="k">Instagram</span><span class="v">Coming soon</span></li>
+  <li><span class="k">Address</span><span class="v">No. 37, Villupuram Main Road,<br>Kannagi Nagar, Villianur,<br>Puducherry – 605110</span></li>
+  <li><span class="k">Hours</span><span class="v">Open daily, 11:30 AM – 11:30 PM<br><span class="hs" data-hs><i></i><span>Open now</span></span></span></li>
+ </ul>
+ </div>
+</div>
+</section>
+
+<section class="view" id="v-menu">
+<style>
+.mh{position:relative;padding:70px 0 40px;overflow:hidden}
+.mh .bgi{position:absolute;right:-4%;top:-20%;width:min(55vw,560px);aspect-ratio:1;border-radius:50%;overflow:hidden;opacity:.45}
+.mh .bgi img{width:100%;height:100%;object-fit:cover;transform:scale(1.2)}
+.mh::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 40%,rgba(10,10,10,.4))}
+.mh .wrap{position:relative;z-index:1}
+.mh h1{font-size:clamp(40px,6vw,72px)}
+.mh p{color:var(--mut);max-width:32em}
+.mbar{position:sticky;top:78px;z-index:5;background:var(--bg);padding:14px 0 10px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
+.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px;flex:1 1 500px}
+.tabs button,.fl button{flex:none;min-height:42px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:14px;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;line-height:1}
+.tabs button[aria-pressed=true]{background:var(--y);color:#1a1206;border-color:var(--y)}
+.srch{position:relative;width:min(100%,280px)}
+.srch input{width:100%;min-height:46px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 18px 0 44px;font:16px Outfit}
+.srch svg{position:absolute;left:16px;top:14px;color:var(--mut)}
+.fl{display:flex;gap:8px;align-items:center;flex-wrap:wrap;color:var(--mut);font-size:14px;margin:8px 0 26px}
+.fl button[aria-pressed=true]{border-color:var(--y);color:var(--y)}
+.mcat{margin:34px 0 16px;display:flex;align-items:center;gap:14px}
+.mcat h2{font-size:clamp(24px,3vw,32px)}
+.mcat::after{content:"";flex:1;height:1px;background:var(--line)}
+.mcat span{color:var(--mut);font-size:14px}
+.mg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.mi{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px 14px;transition:border-color .25s,transform .25s}
+.mi:hover{border-color:#f6b51e;transform:translateY(-2px)}
+.mi .th{flex:none;width:64px;height:64px;border-radius:14px;overflow:hidden}
+@media(max-width:480px){.mi{padding:10px;gap:10px}.mi .th{width:52px;height:52px}.mi h3{font-size:15px}.mi .pz{font-size:16px}.mh{padding:40px 0 20px}.mh .bgi{width:70vw;top:-10%;right:-25%}.srch{width:100%}.mbar{padding-top:10px}}
+.mi .th img{width:100%;height:100%;object-fit:cover}
+.mi .tx{flex:1}
+.mi h3{font-size:16px;font-weight:700;line-height:1.25;display:flex;gap:8px;align-items:flex-start}
+.mi h3 .vd{margin-top:1px}
+.mi p{margin:3px 0 0;font-size:13px;color:var(--mut);line-height:1.35}
+.mi .pz{flex:none;text-align:right;font-weight:800;color:var(--y);font-size:18px;white-space:nowrap}
+.mi .pz small{display:block;font-size:11px;color:var(--mut);font-weight:600}
+#none{display:none;color:var(--mut);padding:40px 0;text-align:center}
+@media(max-width:1000px){.mbar{top:70px}}
+</style>
+<div class="mh">
+ <div class="bgi"><img src="img/legpiece.jpg" alt=""></div>
+ <div class="wrap">
+  <div class="eb">Full menu</div>
+  <h1>Our Culinary <span class="sc">Menu</span></h1>
+  <p>Starters, tandoor and grill, Indian gravies, biriyani, meals, Chinese noodles and rice, soups and breads. Call 95005 14830 to order.</p>
+ </div>
+</div>
+<div class="wrap" style="padding-bottom:80px">
+ <div class="mbar"><div class="tabs" id="mtabs" role="toolbar" aria-label="Categories"></div><label class="srch"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="mq" type="search" placeholder="Search dishes…" aria-label="Search dishes"></label></div>
+ <div class="fl" id="mfl">Filter: <button data-f="v" aria-pressed="false"><span class="vd" style="width:16px;height:16px"></span>Veg</button><button data-f="n" aria-pressed="false"><span class="vd n" style="width:16px;height:16px"></span>Non-veg</button></div>
+ <div id="mlist"></div>
+ <p id="none">No dishes match. Try another search or filter.</p>
+ <p class="note" style="margin-top:26px">Prices as on the restaurant's menu card and may change. Egg Rice is read from the card as Rs. 100.</p>
+</div>
+</section>
+
+
+</main>
+
+<style>
+.cta{padding-block:90px 40px;position:relative}
+.cta>.sc{font-size:clamp(32px,4vw,46px)}
+.cta h2{font-size:clamp(44px,7vw,84px)}
+.cta .badge{right:12%;top:70px;bottom:auto}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:30px;padding:60px 0 30px;border-top:1px solid var(--line);margin-top:60px}
+.fgrid h4{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--y);margin-bottom:14px}
+.fgrid a{display:block;color:var(--mut);text-decoration:none;margin-bottom:8px;cursor:pointer}
+.fgrid a:hover{color:var(--ink)}
+.fgrid p{color:var(--mut);margin:12px 0}
+
+.huge{font-weight:900;font-size:clamp(70px,17vw,250px);line-height:.85;letter-spacing:-.04em;white-space:nowrap;text-align:center;margin-top:20px;background:linear-gradient(180deg,var(--y2),#c98a0a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.fb{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;color:#808080;font-size:13px;padding-block:24px 30px}
+.fb .sc{font-size:18px}
+@media(max-width:820px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.fgrid>div:first-child{grid-column:1/-1}.cta .badge{display:none}}
+@media(max-width:600px){.cta{padding-block:60px 20px}.cta h2{font-size:clamp(38px,11vw,60px)}.cta .ctas .btn{flex:1 1 140px}.fgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 18px;padding:40px 0 20px;margin-top:40px}.fgrid>div:first-child,.fgrid>div:last-child{grid-column:1/-1}.fgrid>div:first-child{display:flex;flex-direction:column;align-items:center;text-align:center}.fgrid .lg{width:120px!important;height:120px!important}.fgrid p{font-size:15px}.huge{font-size:clamp(60px,19vw,120px);margin-top:10px}.fb{flex-direction:column;align-items:center;text-align:center;gap:4px}}
+</style>
+<footer id="contact">
+ <div class="wrap cta">
+  <span class="sc rv">Hungry yet?</span>
+  <h2 class="rv">Let's get you fed.<svg class="heart" viewBox="0 0 24 24" fill="none" stroke="#f6b51e" stroke-width="2" style="width:.3em"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg></h2>
+  <div class="ctas rv" style="margin-top:28px"><a class="btn by" href="tel:+919500514830">Call 95005 14830</a><a class="btn bo" data-go="menu">View Menu</a></div>
+  <div class="badge" aria-hidden="true" style="position:absolute;width:118px;height:118px"><svg viewBox="0 0 120 120"><defs><path id="cp2" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><text font-size="11.5" font-weight="700" letter-spacing="3.2" fill="#f7f1ea" font-family="Outfit"><textPath href="#cp2">FREE HOME DELIVERY • DINE IN •</textPath></text></svg><img src="img/logo.svg" alt="" style="position:absolute;inset:26px;width:66px;height:66px;animation:none"></div>
+  <div class="fgrid">
+   <div><button class="logo" data-go="home"><img class="lg" src="img/logo.svg" alt="Hot Chili Restaurant logo" style="width:150px;height:150px"></button>
+    <p>Indian, Chinese and tandoori family restaurant in Villianur. Halal certified, with free home delivery.</p></div>
+   <div><h4>Explore</h4><a data-go="menu">Full Menu</a><a data-go="home#popular">Popular Dishes</a><a data-go="home#meals">Meals &amp; Deals</a><a data-go="contact">Contact Us</a></div>
+   <div><h4>Call to order</h4><a href="tel:+919500514830">95005 14830</a><a href="tel:+919500423103">95004 23103</a><p style="margin-top:4px">Free home delivery</p></div>
+   <div><h4>Visit us</h4><p style="margin-top:0">No. 37, Villupuram Main Road,<br>Kannagi Nagar, Villianur,<br>Puducherry – 605110</p><a href="https://www.google.com/maps/search/?api=1&query=Hot+Chili+Family+Restaurant+Villupuram+Main+Road+Villianur+Puducherry">Open in Google Maps ↗</a></div>
+  </div>
+ </div>
+ <div class="huge" aria-hidden="true">HOT CHILI</div>
+ <div class="wrap fb"><span>© <span id="yr"></span> Hot Chili Family Restaurant, Villianur.</span><span>Eat · Treat · <span class="sc">Repeat</span></span></div>
+</footer>
+<style>
+.fab{position:fixed;right:18px;bottom:18px;z-index:55;display:flex;flex-direction:column;align-items:flex-end;gap:12px}
+.fab a,.fab button{display:flex;align-items:center;gap:10px;border:0;cursor:pointer;text-decoration:none;font:700 15px Outfit,sans-serif;border-radius:999px;box-shadow:0 12px 30px -8px rgba(0,0,0,.7);transition:transform .2s}
+.fab a:hover,.fab button:hover{transform:translateY(-3px) scale(1.03)}
+.fab .wa{width:60px;height:60px;justify-content:center;background:#25d366;color:#fff;position:fixed;left:18px;bottom:18px}
+.fab .wa::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:ping 2s ease-out infinite}
+.fab .mn{height:50px;padding:0 20px 0 16px;background:var(--y);color:#1a1206}
+@keyframes ping{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.6);opacity:0}}
+#mv{position:fixed;inset:0;z-index:80;background:#0b0b0b;display:none;flex-direction:column}
+#mv.on{display:flex}
+#mv .bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;background:#141414;border-bottom:1px solid var(--line)}
+#mv .bar b{font-size:17px}
+#mv .bar div{display:flex;gap:8px}
+#mv .bar a,#mv .bar button{min-height:42px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:#202020;color:var(--ink);font:700 14px Outfit;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+#mv .bar a.y{background:var(--y);color:#1a1206;border-color:var(--y)}
+#mv .sc2{flex:1;overflow:auto;padding:16px;display:flex;justify-content:center}
+#mv img{width:100%;max-width:1000px;height:auto;border-radius:12px;align-self:flex-start}
+#mv .hint{text-align:center;font-size:13px;color:var(--mut);padding:8px 16px 14px}
+@media(max-width:600px){.fab{right:14px;bottom:14px}.fab .wa{width:54px;height:54px;left:14px;bottom:14px}.fab .mn{height:46px;padding:0 16px 0 13px;font-size:14px}#mv .bar b{display:none}#mv .bar{justify-content:flex-end}}
+</style>
+<style>
+@media(max-width:700px){
+ .sec{padding-block:44px}
+ .sh{margin-bottom:20px}
+ .mq{height:110px;margin:0 0 4px}.s1{top:18px}.s2{top:54px}
+ .promise{padding:48px 0 28px}
+ .hero .wrap{padding-bottom:34px}
+ .steps{margin-top:26px;gap:26px}
+ .board{height:640px;margin-top:10px}
+ .cats{padding-bottom:6px}
+ .ctr{margin-bottom:18px!important}
+ .perks{margin-top:20px}
+ .cta{padding-block:44px 16px}
+ .fgrid{margin-top:28px;padding-top:30px}
+ .huge{margin-top:0}
+ .fb{padding-block:16px 90px}
+ .mh{padding:36px 0 16px}
+ .cm{padding:44px 20px 70px}.ctop2{margin-bottom:30px}
+ #offers{padding-top:0!important}
+ .hctas{flex-wrap:nowrap;gap:10px}.hctas .btn{flex:1 1 0;padding:0 12px;font-size:14.5px}.hctas .cn,.hctas .ar{display:none}
+}
+</style>
+<div class="fab">
+ <button class="mn" id="mnb" aria-label="View and download the menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Menu</button>
+ <a class="wa" href="https://wa.me/919500514830?text=Hi%20Hot%20Chili%2C%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener" aria-label="Order on WhatsApp"><svg width="30" height="30" viewBox="0 0 32 32" fill="#fff"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.4 14.6 14.6 0 0 0 5.6 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.4z"/></svg></a>
+</div>
+<div id="mv" role="dialog" aria-modal="true" aria-label="Hot Chili menu">
+ <div class="bar"><b>Hot Chili · Full Menu</b><div><a class="y" href="img/hot-chili-menu.jpg" target="_blank" rel="noopener">Open full size</a><button id="mvx" aria-label="Close menu">Close ✕</button></div></div>
+ <div class="sc2"><img src="img/hot-chili-menu.jpg" alt="Hot Chili full menu with prices" loading="lazy"></div>
+ <p class="hint">To save: long-press the menu (phone) or right-click and choose "Save image" (computer).</p>
+</div>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ---------- full menu from the menu card ---------- */
+const M=[
+ ['Non-Veg Starters',0,[['Chicken 65',100,'','chicken65'],['Chicken Wings',100,'','wings'],['Chicken Lollipop',100,'','c65'],['Chilli Chicken',150,'Dry / Gravy','chilligravy'],['Chicken Manchurian',150,'Dry / Gravy','manchurian'],['Dragon Chicken',190,'Dry / Gravy','dragon'],['Chicken Majestic',190,'','fry'],['Kaadai 65',150,'','chicken65']]],
+ ['Veg Starters',1,[['Paneer 65',150,'','paneer65'],['Gobi 65',130,'','sample-vegstarter'],['Mushroom 65',130,'','mushroom65']]],
+ ['Tandoori & Grill',0,[['Tandoori Chicken (Full)',450,'','grill'],['Tandoori Chicken (Half)',240,'','grill'],['Tandoori Chicken (Quarter)',120,'','grill'],['Grill Chicken (Full)',450,'','legpiece'],['Grill Chicken (Half)',240,'','legpiece'],['Grill Chicken (Quarter)',120,'','legpiece']]],
+ ['Indian Gravy Non-Veg',0,[['Chicken Masala',150],['Pepper Chicken Fry',170,'Dry / Gravy','fry'],['Butter Chicken Masala',210,'','naanred'],['Panjabi Chicken Masala',210],['Hyderabad Chicken Masala',210],['Chettinadu Chicken Masala',190],['Kadai Chicken Masala',200],['Kadai Pepper Masala',200,'Dry / Gravy'],['Mutton Masala',250,'','mutton'],['Mutton Pepper Masala',270,'Dry / Gravy','mutton'],['Mutton Chettinadu Masala',270,'','mutton'],['Kadai Mutton Masala',280,'','mutton'],['Kaadai Masala',170],['Prawn Masala',190,'','prawn'],['Prawn Pepper Fry',200,'Dry / Gravy','prawn'],['Prawn Chettinadu Masala',210,'','prawn'],['Egg Kima',100,'','eggkima'],['Chicken Liver Fry',90,'Dry / Gravy']]],
+ ['Indian Gravy Veg',1,[['Paneer Masala',150,'','naancurry'],['Paneer Butter Masala',170,'','naancurry'],['Kadai Paneer Masala',190,'','naancurry'],['Mushroom Masala',150],['Mushroom Pepper',170],['Gobi Masala',150],['Channa Masala',80],['Dall',80]]],
+ ['Biriyani',0,[['Plain Biriyani',80,'',null,1],['Egg Biriyani',100],['Chicken Biriyani',120],['65 Biriyani',140],['Kaadai Thokku Biriyani',150],['Prawn Thokku Biriyani',170,'','sample-biriyani'],['Mutton Biriyani',250,'','sample-biriyani']]],
+ ['Non Veg Meals',0,[['Non Veg Meals',100,'Rice, fish curry, chicken curry, sambar, rasam, butter milk, boiled egg'],['Special Non Veg Meals',140,'Non veg meals + fish fry']]],
+ ['Veg Noodles',1,[['Veg Noodles',100],['Gobi Noodles',130],['Paneer Noodles',130],['Mushroom Noodles',130],['Mixed Veg Noodles',150],['Schezwan Veg Noodles',130]]],
+ ['Non-Veg Noodles',0,[['Chicken Noodles',120],['Egg Noodles',100],['Prawn Noodles',160],['Schezwan Noodles',150],['Mixed Noodles',180]]],
+ ['Veg Rice',1,[['Veg Rice',100],['Gobi Rice',130],['Paneer Rice',130],['Mushroom Rice',130],['Mixed Veg Rice',150],['Schezwan Veg Rice',130]]],
+ ['Non-Veg Rice',0,[['Chicken Rice',120],['Egg Rice',100],['Prawn Rice',160],['Schezwan Rice',150],['Mixed Rice',180]]],
+ ['Soup',1,[['Clear Soup','60 / 80','Veg / Non-veg',null,2],['Hot & Sour Soup','60 / 80','Veg / Non-veg',null,2],['Sweet Corn Soup',70,'','sweetcorn'],['Mushroom Soup',80]]],
+ ['Tandoori Breads',1,[['Plain Naan',35,'1 pc'],['Butter Naan',40,'1 pc'],['Garlic Naan',50,'1 pc'],['Butter Roti',30,'1 pc'],['Plain Roti',25,'1 pc'],['Kulcha (Plain)',50,'1 pc'],['Kulcha (Butter)',55,'1 pc'],['Kulcha (Paneer)',60,'1 pc'],['Phulka Roti',35,'2 pcs']]]];
+const CIMG={'Non-Veg Starters':'chicken65','Veg Starters':'sample-vegstarter','Tandoori & Grill':'grill','Indian Gravy Non-Veg':'naanred','Indian Gravy Veg':'naancurry','Biriyani':'sample-biriyani','Non Veg Meals':'sample-meals','Veg Noodles':'vnoodles','Non-Veg Noodles':'sample-noodles','Veg Rice':'sample-friedrice','Non-Veg Rice':'crice','Soup':'sample-soup','Tandoori Breads':'sample-naan'};
+const all=[];M.forEach(([c,v,items])=>items.forEach(([n,p,d,img,ov])=>all.push({c,n,p,d:d||'',img:img||CIMG[c],v:ov===1?0:ov===2?2:v})));
+$('#dishcount').textContent=all.length+'+';
+
+/* ---------- routing ---------- */
+const views=['home','menu','contact'];let cur='';
+function show(v,anchor){
+ if(!views.includes(v))v='home';
+ if(v!==cur){$$('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));cur=v;if(!anchor)window.scrollTo(0,0);obs()}
+ $$('.pills a').forEach(a=>a.classList.toggle('on',a.dataset.go===v));
+ if(anchor){const el=document.getElementById(anchor);if(el)setTimeout(()=>el.scrollIntoView({behavior:'smooth'}),40)}
+}
+function go(t){
+ const [v,a]=t.split('#');const h=v==='home'?'':v;
+ if(location.hash.slice(1)!==h)history.replaceState(null,'',h?'#'+h:location.pathname+location.search);
+ show(v,a);$('#pills').classList.remove('open');$('#mb').setAttribute('aria-expanded',false);
+}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-go]');if(t){e.preventDefault();go(t.dataset.go)}});
+addEventListener('hashchange',()=>show(location.hash.slice(1)||'home'));
+const placeNav=()=>{const r=$('#hd .hb').getBoundingClientRect();$('#pills').style.top=Math.round(r.bottom+8)+'px'};
+$('#mb').addEventListener('click',()=>{placeNav();const o=$('#pills').classList.toggle('open');$('#mb').setAttribute('aria-expanded',o)});
+addEventListener('scroll',()=>{if($('#pills').classList.contains('open'))placeNav()},{passive:true});addEventListener('resize',()=>{if(innerWidth>1000)$('#pills').style.top=''});
+
+/* ---------- home ---------- */
+const mA=['Chicken 65','Tandoori Chicken','Dragon Chicken','Chettinadu Masala','Mutton Biriyani','Schezwan Noodles','Grill Chicken','Butter Naan','Kaadai Thokku Biriyani'];
+const mB=['Fresh from the Tandoor','Halal Certified','Free Home Delivery','Eat · Treat · Repeat','Indian · Chinese · Tandoori'];
+$('#m1').innerHTML=[...mA,...mA].map(x=>`<span>${x}</span><i>✺</i>`).join('');
+$('#m2').innerHTML=[...mB,...mB,...mB].map(x=>`<span>${x}</span><i>✺</i>`).join('');
+const POP=[['grill','Tandoori Chicken','Yogurt and red masala marinade, roasted in the tandoor with onion and lime.','From Rs. 120','Quarter · Half · Full','Bestseller',0],
+ ['legpiece','Grill Chicken','Juicy charcoal-grilled chicken with a spicy dip on the side.','From Rs. 120','Quarter · Half · Full','Popular',0],
+ ['chilligravy','Chilli Chicken','Crispy chicken tossed with capsicum, onion and green chilli in a spicy sauce.','Rs. 150','Dry or gravy','Hot',0],
+ ['dragon','Dragon Chicken','Crispy chicken strips in a fiery red chilli and cashew glaze.','Rs. 190','Dry or gravy','',0],
+ ['chicken65','Chicken 65','The classic crispy, spicy fried chicken with curry leaves.','Rs. 100','Non-veg starter','',0],
+ ['c65','Chicken Lollipop','Crispy, saucy lollipops with a spicy dip. Kids and adults love it.','Rs. 100','Non-veg starter','',0],
+ ['naanred','Kadai Chicken Masala','Chicken cooked with capsicum and fresh kadai masala. Best with naan.','Rs. 200','Indian gravy','Popular',0],
+ ['naancurry','Paneer Butter Masala','Soft paneer in a rich, buttery tomato gravy.','Rs. 170','Indian gravy veg','',1],
+ ['sample-biriyani','Chicken Biriyani','Fragrant seeraga samba style biriyani with tender chicken and raita.','Rs. 120','Also mutton, prawn, egg','Popular',0],
+ ['sample-noodles','Schezwan Noodles','Wok-tossed noodles in fiery schezwan sauce.','Rs. 150','Veg from Rs. 100','Hot',0],
+ ['mutton','Mutton Masala','Tender mutton slow-cooked in a rich, spicy masala.','Rs. 250','Indian gravy','',0],
+ ['prawn','Prawn Pepper Fry','Juicy prawns tossed with black pepper and curry leaves.','Rs. 200','Dry or gravy','Hot',0],
+ ['sample-meals','Non Veg Meals','Rice, fish curry, chicken curry, sambar, rasam, butter milk and egg.','Rs. 100','Special with fish fry Rs. 140','Value',0]];
+$('#poprail').innerHTML=POP.map(x=>`<article class="pc"><div class="ph"><img src="img/${x[0]}.jpg" alt="${esc(x[1])}" loading="lazy">${x[5]?`<span class="tag">${x[5]}</span>`:''}<span class="vd ${x[6]?'':'n'}" title="${x[6]?'Veg':'Non-veg'}"></span></div><h3>${esc(x[1])}</h3><p>${esc(x[2])}</p><div class="pr"><b>${x[3]}</b><small>${x[4]}</small></div></article>`).join('');
+$$('.arrows button').forEach(b=>b.addEventListener('click',()=>{const r=$('#poprail');r.scrollBy({left:r.clientWidth*.8*b.dataset.r,behavior:'smooth'})}));
+const ico={rice:'<path d="M4 12h16a8 8 0 0 1-16 0zM8 8c0-2 2-2 2-4M13 8c0-2 2-2 2-4"/>',noodle:'<path d="M4 12h16a8 8 0 0 1-16 0zM7 3l3 9M12 3l1 9M18 3l-3 9"/>',soup:'<path d="M3 11h18a9 9 0 0 1-18 0zM8 7c0-2 1-2 1-4M12 7c0-2 1-2 1-4M16 7c0-2 1-2 1-4"/>',bread:'<path d="M4 13c0-5 4-8 8-8s8 3 8 8v5H4zM9 9v4M15 9v4"/>'};
+const CATS=[['Starters','Non-Veg Starters','c65'],['Tandoori','Tandoori & Grill','grill'],['Veg Starters','Veg Starters','paneer65'],['Chicken Gravy','Indian Gravy Non-Veg','naanred'],['Mutton','Indian Gravy Non-Veg','mutton'],['Veg Gravy','Indian Gravy Veg','naancurry'],['Biriyani','Biriyani','sample-biriyani'],['Noodles','Veg Noodles','sample-noodles'],['Fried Rice','Veg Rice','sample-friedrice'],['Meals','Non Veg Meals','sample-meals'],['Soups','Soup','sample-soup'],['Naan & Roti','Tandoori Breads','sample-naan']];
+$('#cats').innerHTML=CATS.map(c=>`<button class="cat" data-cat="${esc(c[1])}"><div class="ci">${c[2]?`<span><img src="img/${c[2]}.jpg" alt="" loading="lazy"></span>`:`<span class="ico"><svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">${ico[c[3]]}</svg></span>`}</div><b>${esc(c[0])}</b></button>`).join('');
+$('#cats').addEventListener('click',e=>{const b=e.target.closest('.cat');if(!b)return;mcat=b.dataset.cat;drawTabs();drawMenu();go('menu')});
+$('#revs').innerHTML=['A','B','C','D','E','F'].map((l,i)=>`<div class="rc" role="group" aria-label="Review ${i+1} of 6"><b>★★★★★</b><p>Paste a real guest review from your Google listing here.</p><div class="who"><i>${l}</i><div><strong>Guest name</strong><br><span class="note">Google review</span></div></div></div>`).join('');
+{const rv=$('#revs'),cards=[...rv.children],dots=$('#rdots');let idx=0,timer,paused=false;
+ dots.innerHTML=cards.map((_,i)=>`<button aria-label="Show review ${i+1}" aria-current="${i===0}"></button>`).join('');
+ const goR=i=>{idx=(i+cards.length)%cards.length;rv.scrollTo({left:cards[idx].offsetLeft-rv.offsetLeft,behavior:'smooth'})};
+ const sync=()=>{const x=rv.scrollLeft;let best=0,d=1e9;cards.forEach((c,i)=>{const dd=Math.abs(c.offsetLeft-rv.offsetLeft-x);if(dd<d){d=dd;best=i}});if(rv.scrollLeft+rv.clientWidth>=rv.scrollWidth-4)best=cards.length-1;idx=best;[...dots.children].forEach((b,i)=>b.setAttribute('aria-current',i===idx))};
+ rv.addEventListener('scroll',()=>{clearTimeout(rv._t);rv._t=setTimeout(sync,80)},{passive:true});
+ dots.addEventListener('click',e=>{const b=e.target.closest('button');if(b)goR([...dots.children].indexOf(b))});
+ $('#rarr').addEventListener('click',e=>{const b=e.target.closest('button');if(b)goR(idx+ +b.dataset.r)});
+ rv.addEventListener('keydown',e=>{if(e.key==='ArrowRight')goR(idx+1);if(e.key==='ArrowLeft')goR(idx-1)});rv.tabIndex=0;
+ const atEnd=()=>rv.scrollLeft+rv.clientWidth>=rv.scrollWidth-4;
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){timer=setInterval(()=>{if(!paused&&!document.hidden&&rv.getBoundingClientRect().top<innerHeight&&rv.getBoundingClientRect().bottom>0)goR(atEnd()?0:idx+1)},4000)}
+ ['mouseenter','touchstart','focusin'].forEach(ev=>rv.addEventListener(ev,()=>paused=true,{passive:true}));['mouseleave','focusout'].forEach(ev=>rv.addEventListener(ev,()=>paused=false));}
+const P=[['grill','Tandoor nights'],['sample-biriyani','Biriyani day'],['chicken65','Chicken 65!'],['naancurry','Paneer love'],['prawn','Prawn sizzler']];
+const pos=[[2,18,-7],[22,40,5],[42,10,-3],[60,34,8],[78,6,-5]],posM=[[1,2,-5],[51,5,5],[2,37,4],[51,40,-4],[26,64,3]];
+const board=$('#board');
+P.forEach(p=>board.insertAdjacentHTML('beforeend',`<div class="pol"><div class="pi"><img src="img/${p[0]}.jpg" alt="${p[1]}" loading="lazy"></div><span>${p[1]}</span></div>`));
+const place=()=>{const m=innerWidth<700?posM:pos;$$('.pol').forEach((el,i)=>{el.style.left=m[i][0]+'%';el.style.top=m[i][1]+'%';el.style.transform=`rotate(${m[i][2]}deg)`})};place();
+let z=10;
+$$('.pol').forEach(el=>el.addEventListener('pointerdown',e=>{
+ if(e.pointerType!=='mouse'){el.style.zIndex=++z;return}
+ e.preventDefault();el.setPointerCapture(e.pointerId);el.style.zIndex=++z;
+ const br=board.getBoundingClientRect(),sx=e.clientX-el.offsetLeft,sy=e.clientY-el.offsetTop;
+ const mv=ev=>{el.style.left=Math.max(-20,Math.min(br.width-el.offsetWidth+20,ev.clientX-sx))+'px';el.style.top=Math.max(-10,Math.min(board.clientHeight-el.offsetHeight+10,ev.clientY-sy))+'px';el.style.transform='rotate(0deg) scale(1.05)'};
+ const up=()=>{el.style.transform=`rotate(${(Math.random()*12-6).toFixed(1)}deg)`;el.removeEventListener('pointermove',mv);el.removeEventListener('pointerup',up)};
+ el.addEventListener('pointermove',mv);el.addEventListener('pointerup',up);
+}));
+const words=['Spice','Love','Fire','Soul'];let wi=0;const rw=$('#rw');
+setInterval(()=>{rw.classList.add('out');setTimeout(()=>{wi=(wi+1)%words.length;rw.textContent=words[wi];rw.classList.remove('out')},400)},2600);
+const pt=$('#ptext');
+[...pt.childNodes].forEach(n=>{if(n.nodeType===3){const f=document.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(w=>{if(!w.trim()){f.append(w);return}const s=document.createElement('span');s.className='w';s.textContent=w;f.append(s)});n.replaceWith(f)}else n.classList.add('w')});
+const pw=[...pt.querySelectorAll('.w')];
+
+/* ---------- menu page ---------- */
+let mcat='All',mq='';const mf=new Set();
+const cats=['All',...M.map(m=>m[0])];
+function drawTabs(){$('#mtabs').innerHTML=cats.map(c=>`<button data-c="${esc(c)}" aria-pressed="${c===mcat}">${esc(c)}</button>`).join('')}
+function drawMenu(){
+ const r=all.filter(x=>(mcat==='All'||x.c===mcat)&&(!mf.has('v')||x.v!==0)&&(!mf.has('n')||x.v!==1)&&(x.n+' '+x.d+' '+x.c).toLowerCase().includes(mq));
+ let h='',last='';
+ r.forEach(x=>{
+  if(x.c!==last){if(last)h+='</div>';const cnt=r.filter(y=>y.c===x.c).length;h+=`<div class="mcat"><h2>${esc(x.c)}</h2><span>${cnt} item${cnt>1?'s':''}</span></div><div class="mg">`;last=x.c}
+  const dot=x.v===2?'<span class="vd"></span><span class="vd n"></span>':`<span class="vd ${x.v?'':'n'}"></span>`;
+  h+=`<div class="mi">${x.img?`<div class="th"><img src="img/${x.img}.jpg" alt="" loading="lazy"></div>`:''}<div class="tx"><h3>${dot}<span>${esc(x.n)}</span></h3>${x.d?`<p>${esc(x.d)}</p>`:''}</div><div class="pz">Rs. ${esc(x.p)}</div></div>`;
+ });
+ if(last)h+='</div>';
+ $('#mlist').innerHTML=h;$('#none').style.display=r.length?'none':'block';
+}
+drawTabs();drawMenu();
+$('#mtabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;mcat=b.dataset.c;drawTabs();drawMenu()});
+$('#mfl').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const f=b.dataset.f;if(mf.has(f))mf.delete(f);else{mf.clear();mf.add(f)}$$('#mfl button').forEach(x=>x.setAttribute('aria-pressed',mf.has(x.dataset.f)));drawMenu()});
+$('#mq').addEventListener('input',e=>{mq=e.target.value.trim().toLowerCase();drawMenu()});
+
+/* ---------- misc ---------- */
+const now=new Date();$('#yr').textContent=now.getFullYear();
+
+
+/* menu viewer */
+const mv=$('#mv');let lastF;
+$('#mnb').addEventListener('click',()=>{lastF=document.activeElement;mv.classList.add('on');document.body.style.overflow='hidden';$('#mvx').focus()});
+const closeMv=()=>{mv.classList.remove('on');document.body.style.overflow='';lastF&&lastF.focus()};
+$('#mvx').addEventListener('click',closeMv);
+mv.addEventListener('click',e=>{if(e.target===mv||e.target.classList.contains('sc2'))closeMv()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&mv.classList.contains('on'))closeMv()});
+
+
+
+/* Google Maps iframe (falls back to the drawn map only if the host blocks embeds) */
+{const sm=$('#smap'),f=document.createElement('iframe');
+ f.src='https://www.google.com/maps?q=Hot+Chili+Family+Restaurant,+Villupuram+Main+Road,+Kannagi+Nagar,+Villianur,+Puducherry+605110&z=16&output=embed';
+ f.title='Hot Chili on Google Maps';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';f.allowFullscreen=true;
+ sm.append(f);sm.classList.add('live');
+ document.addEventListener('securitypolicyviolation',e=>{if(/google/.test(e.blockedURI||'')&&/frame/.test(e.violatedDirective||e.effectiveDirective||'')){f.remove();sm.classList.remove('live')}});}
+/* opening hours (Asia/Kolkata) */
+function hoursUI(){const t=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Kolkata'})),h=t.getHours()+t.getMinutes()/60,open=h>=11.5&&h<23.5;
+ const txt=open?'Open now · closes 11:30 PM':h<11.5?'Closed · opens 11:30 AM':'Closed · opens 11:30 AM tomorrow';
+ $$('[data-hs]').forEach(e=>{e.classList.toggle('cl2',!open);e.querySelector('span').textContent=txt})}
+hoursUI();setInterval(hoursUI,60000);
+/* ---------- scroll ---------- */
+const hd=$('#hd'),prog=$('#prog');
+function onScroll(){
+ const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;
+ prog.style.width=(h>0?y/h*100:0)+'%';hd.classList.toggle('s',y>60);
+ if(cur==='home'){const r=pt.getBoundingClientRect(),k=Math.min(1,Math.max(0,(innerHeight*.85-r.top)/(r.height+innerHeight*.35)));const c=Math.round(k*pw.length);pw.forEach((w,i)=>w.classList.toggle('on',i<c))}
+}
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',place);
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+function obs(){$$('.view.on .rv:not(.in), footer .rv:not(.in)').forEach(el=>io.observe(el))}
+show(location.hash.slice(1)||'home');onScroll();
+}
+</script>
+</body>
+</html>
