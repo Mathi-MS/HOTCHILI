@@ -3,7 +3,7 @@ HOT CHILI FAMILY RESTAURANT - WEBSITE
 
 Files
 -----
-index.html   The whole website (Home, Menu and Contact pages).
+index.html   The whole website (Home, Menu, Cart and Contact pages).
 img/         Logo, food photos and the downloadable menu image.
 
 How to put it online
@@ -20,4 +20,4 @@ Notes
 - Fonts load from Google Fonts, so an internet connection is needed.
 - To change a photo, replace the file in img/ with a new one that
   has the same file name.
-- WhatsApp button uses 95005 14830.
+- WhatsApp button and cart orders use 95005 14830.
