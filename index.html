@@ -197,9 +197,9 @@ header.s .logo .sc{display:none}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
 .chips span{font-size:13px;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--line)}
 .sizes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:22px;max-width:380px}
-.sizes div{background:rgba(0,0,0,.3);border:1px solid #3a3a3a;border-radius:16px;padding:10px 16px;text-align:center}
+.sizes div{background:rgba(0,0,0,.3);border:1px solid #3a3a3a;border-radius:16px;padding:10px 6px;text-align:center}
 .sizes small{display:block;font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.1em}
-.sizes b{font-size:22px;color:var(--y)}
+.sizes b{font-size:clamp(16px,2.2vw,22px);color:var(--y);white-space:nowrap}
 .plate{position:relative;justify-self:center;width:min(100%,360px);aspect-ratio:1}
 .plate .pi{width:100%;height:100%;border-radius:50%;overflow:hidden;box-shadow:0 0 0 10px #1b1b1b,0 30px 60px -10px #000;animation:spin 50s linear infinite}
 .plate .pi img{width:100%;height:100%;object-fit:cover;transform:scale(1.2)}
@@ -492,7 +492,7 @@ header.s .logo .sc{display:none}
 .mcat h2{font-size:clamp(24px,3vw,32px)}
 .mcat::after{content:"";flex:1;height:1px;background:var(--line)}
 .mcat span{color:var(--mut);font-size:14px}
-.mg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.mg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:14px}
 .mi{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px 14px;transition:border-color .25s,transform .25s}
 .mi:hover{border-color:#f6b51e;transform:translateY(-2px)}
 .mi .th{flex:none;width:64px;height:64px;border-radius:14px;overflow:hidden}
@@ -534,6 +534,7 @@ header.s .logo .sc{display:none}
 
 <section class="view" id="v-cart">
 <style>
+.ct [hidden]{display:none}
 .ct{max-width:1140px;margin:0 auto;padding:48px 20px 90px}
 .chead{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:28px}
 .chead h1{font-size:clamp(40px,6vw,62px)}
@@ -583,7 +584,7 @@ header.s .logo .sc{display:none}
 </style>
 <div class="ct">
  <div class="chead"><h1>Your <span class="sc">Cart</span></h1><div id="ctools"><button class="link" data-go="menu">+ Add more dishes</button> &nbsp; <button class="link" id="cclear">Clear cart</button></div></div>
- <div class="empty" id="cempty"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11h10.2L20 7H6"/><circle cx="9" cy="19.5" r="1.4"/><circle cx="17" cy="19.5" r="1.4"/></svg><p>Your cart is empty. Add dishes from the menu.</p><a class="btn by" data-go="menu">Browse Menu</a></div>
+ <div class="empty" id="cempty"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11h10.2L20 7H6"/><circle cx="9" cy="19.5" r="1.4"/><circle cx="17" cy="19.5" r="1.4"/></svg><p id="cmsg" role="status">Your cart is empty. Add dishes from the menu.</p><a class="btn by" data-go="menu">Browse Menu</a><div id="cundo" hidden><button class="link" type="button">Didn't send it? Bring my items back</button></div></div>
  <div class="cgrid" id="cfull" hidden>
   <div>
    <div class="box"><h2><i>1</i>Your dishes</h2><div id="clines"></div></div>
@@ -635,6 +636,7 @@ header.s .logo .sc{display:none}
 </style>
 <footer id="contact">
  <div class="wrap cta">
+  <div id="chstart" hidden></div>
   <span class="sc rv">Hungry yet?</span>
   <h2 class="rv">Let's get you fed.<svg class="heart" viewBox="0 0 24 24" fill="none" stroke="#f6b51e" stroke-width="2" style="width:.3em"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg></h2>
   <div class="ctas rv" style="margin-top:28px"><a class="btn by" href="tel:+919500514830">Call 95005 14830</a><a class="btn bo" data-go="menu">View Menu</a></div>
@@ -647,6 +649,7 @@ header.s .logo .sc{display:none}
    <div><h4>Visit us</h4><p style="margin-top:0">No. 37, Villupuram Main Road,<br>Kannagi Nagar, Villianur,<br>Puducherry – 605110</p><a href="https://www.google.com/maps/search/?api=1&query=Hot+Chili+Family+Restaurant+Villupuram+Main+Road+Villianur+Puducherry">Open in Google Maps ↗</a></div>
   </div>
  </div>
+ <div id="chland" hidden></div>
  <div class="huge" aria-hidden="true">HOT CHILI</div>
  <div class="wrap fb"><span>© <span id="yr"></span> Hot Chili Family Restaurant, Villianur.</span><span>Eat · Treat · <span class="sc">Repeat</span></span></div>
 </footer>
@@ -703,6 +706,28 @@ header.s .logo .sc{display:none}
  <div class="sc2"><img src="img/hot-chili-menu.jpg" alt="Hot Chili full menu with prices" loading="lazy"></div>
  <p class="hint">To save: long-press the menu (phone) or right-click and choose "Save image" (computer).</p>
 </div>
+<style>
+:root{--cw:min(520px,82vw)}
+#chstart{height:calc(var(--cw)*.36)}
+#chland{height:calc(var(--cw)*.2)}
+#chstart[hidden],#chland[hidden],#chili[hidden]{display:none}
+/* desktop: the chili waits to the right of the heading, in place of the round badge */
+@media(min-width:1000px){
+ :root{--cw:min(500px,37vw)}
+ #chstart{position:absolute;right:20px;top:135px;width:var(--cw)}
+ #chstart:not([hidden])~.badge{display:none}
+}
+body{position:relative}
+#chclip{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:40}
+#chili{position:absolute;left:0;top:0;width:var(--cw);aspect-ratio:900/322;will-change:transform}
+#chili img{position:absolute;filter:drop-shadow(0 14px 14px rgba(0,0,0,.5))}
+#chili .body{inset:0;width:100%;height:100%;transform-origin:50% 82%}
+#chili .half{visibility:hidden}
+#chili .seed{left:0;top:0;visibility:hidden;filter:drop-shadow(0 3px 3px rgba(0,0,0,.6))}
+#chili.broke .whole{visibility:hidden}
+#chili.broke .half,#chili.broke .seed{visibility:visible}
+</style>
+<div id="chclip"><div id="chili" aria-hidden="true" hidden><img class="body half" id="chl" src="img/chili-left.webp" alt=""><img class="body half" id="chr" src="img/chili-right.webp" alt=""><img class="body whole" id="chw" src="img/chili-whole.webp" alt=""></div></div>
 <script>
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
@@ -734,7 +759,7 @@ $('#dishcount').textContent=all.length+'+';
 const views=['home','menu','contact','cart'];let cur='';
 function show(v,anchor){
  if(!views.includes(v))v='home';
- if(v!==cur){$$('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));cur=v;drawCount();if(!anchor)window.scrollTo(0,0);obs()}
+ if(v!==cur){$$('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));cur=v;drawCount();requestAnimationFrame(chiliUI);if(!anchor)window.scrollTo(0,0);obs()}
  $$('.pills a').forEach(a=>a.classList.toggle('on',a.dataset.go===v));
  if(anchor){const el=document.getElementById(anchor);if(el)setTimeout(()=>el.scrollIntoView({behavior:'smooth'}),40)}
 }
@@ -832,17 +857,21 @@ function card(x){
  const op=x.o.length>1?`<div class="op" role="group" aria-label="Choose option">${x.o.map((o,i)=>{const q=cart[keyOf(x,i)];return `<button data-s="${i}" aria-pressed="${i===x.s}">${o[0]}${q?' × '+q:''}</button>`}).join('')}</div>`:'';
  return `<div class="mi" data-id="${x.id}">${x.img?`<div class="th"><img src="img/${x.img}.jpg" alt="" loading="lazy"></div>`:''}<div class="tx"><h3>${dotOf(x.v)}<span>${esc(x.n)}</span></h3>${x.d?`<p>${esc(x.d)}</p>`:''}${op}</div><div class="buy"><div class="pz">Rs. ${x.o[x.s][1]}</div>${n?stepper(k,n,x.n):`<button class="add" data-k="${esc(k)}" data-q="1" aria-label="Add ${esc(x.n+' '+x.o[x.s][0])} to cart">Add +</button>`}</div></div>`;
 }
+let sent=null;   /* items of the last order, so they can be restored */
 const lines=()=>Object.entries(cart).map(([k,n])=>({k,n,...lookup[k]}));
 const totals=()=>lines().reduce((t,l)=>({n:t.n+l.n,rs:t.rs+l.n*l.price}),{n:0,rs:0});
 function drawCount(){
  const t=totals();
  $$('.cnt').forEach(e=>{e.textContent=t.n;e.hidden=!t.n});
- $('#mnb').hidden=cur==='cart';
+ $('#mnb').hidden=$('.fab .wa').hidden=cur==='cart';
  const f=$('#cfab');f.hidden=!t.n||cur==='cart';f.textContent=`View cart · ${t.n} · Rs. ${t.rs}`;
 }
 const ADDS=['Butter Naan','Garlic Naan','Plain Roti','Chicken Biriyani','Chicken 65','Sweet Corn Soup'];
 function drawCart(){
  const l=lines(),t=totals();
+ if(l.length)sent=null;   /* a new cart replaces the order just sent */
+ $('#cmsg').textContent=sent?'Your order is typed into WhatsApp. Press send there to place it.':'Your cart is empty. Add dishes from the menu.';
+ $('#cundo').hidden=!sent;
  $('#cempty').hidden=!!l.length;$('#cfull').hidden=!l.length;$('#ctools').hidden=!l.length;
  $('#clines').innerHTML=l.map(y=>`<div class="cln"><div class="pic"><img src="img/${y.x.img}.jpg" alt=""></div><div class="tx"><h3>${dotOf(y.x.v===2?(y.label==='Veg'?1:0):y.x.v)}<span>${esc(y.x.n)}</span></h3><p>${y.label?`<em>${y.label}</em>`:''}<span>Rs. ${y.price} each</span><button data-k="${esc(y.k)}" data-q="-99" aria-label="Remove ${esc(y.x.n+' '+y.label)}">Remove</button></p></div>${stepper(y.k,y.n,y.x.n)}<div class="amt">Rs. ${y.n*y.price}</div></div>`).join('');
  $('#cbill').innerHTML=l.map(y=>`<div class="tot"><span>${y.n} × ${esc(y.x.n)}${y.label?' ('+y.label+')':''}</span><span>Rs. ${y.n*y.price}</span></div>`).join('');
@@ -862,7 +891,9 @@ $('#cfull').addEventListener('click',e=>{const b=e.target.closest('button');if(!
 $('#cclear').addEventListener('click',()=>{if(!confirm('Remove all items from the cart?'))return;cart={};save();drawMenu()});
 $('#cform').addEventListener('submit',e=>{e.preventDefault();const l=lines();if(!l.length)return;const f=new FormData(e.target),v=n=>String(f.get(n)||'').trim();
  const msg=['Hi Hot Chili, I would like to place an order.','',...l.map(y=>`${y.n} x ${y.x.n}${y.label?' ('+y.label+')':''} - Rs. ${y.n*y.price}`),'',`Total: Rs. ${totals().rs}`,'',`Name: ${v('name')}`,`Phone: ${v('phone')}`,`Address: ${v('addr')}`,...(v('note')?[`Note: ${v('note')}`]:[])].join('\n');
- window.open('https://wa.me/919500514830?text='+encodeURIComponent(msg),'_blank','noopener')});
+ window.open('https://wa.me/919500514830?text='+encodeURIComponent(msg),'_blank','noopener');
+ sent=cart;cart={};e.target.elements.note.value='';save();drawMenu();window.scrollTo(0,0)});
+$('#cundo').addEventListener('click',()=>{if(!sent)return;cart=sent;save();drawMenu()});
 addEventListener('storage',e=>{if(e.key!==KEY)return;try{cart=JSON.parse(e.newValue)||{}}catch(x){cart={}}for(const k in cart)if(!lookup[k])delete cart[k];drawCount();drawCart();drawMenu()});
 
 drawTabs();drawMenu();drawCart();
@@ -895,10 +926,64 @@ function hoursUI(){const t=new Date(new Date().toLocaleString('en-US',{timeZone:
  const txt=open?'Open now · closes 11:30 PM':h<11.5?'Closed · opens 11:30 AM':'Closed · opens 11:30 AM tomorrow';
  $$('[data-hs]').forEach(e=>{e.classList.toggle('cl2',!open);e.querySelector('span').textContent=txt})}
 hoursUI();setInterval(hoursUI,60000);
+/* ---------- home footer chili: falls with the scroll and breaks on top of HOT CHILI ---------- */
+const ch=$('#chili'),chw=$('#chw'),chl=$('#chl'),chr=$('#chr'),still=matchMedia('(prefers-reduced-motion: reduce)');
+chl.style.transformOrigin=chr.style.transformOrigin='50% 55%';
+/* the two halves: from closed up (looks whole) to lying apart */
+const shut=[['translate(1.7%,0) rotate(0deg)'],['translate(-1.7%,0) rotate(0deg)']];
+/* how far the pieces fall after breaking: from the top of the letters to the bottom */
+const dropPx=()=>parseFloat(getComputedStyle($('.huge')).fontSize)*.7-ch.offsetHeight*.03;
+const seeds=Array.from({length:24},(_,i)=>{const e=new Image();e.src=`img/chili-seed${i%4+1}.webp`;e.alt='';e.className='seed';ch.append(e);return e});
+let broke=false,raf=0,anims=[];
+/* seeds: thrown from the break, pulled down by gravity, bounce on the letters and settle */
+function burst(instant){
+ const W=ch.offsetWidth,H=ch.offsetHeight,u=W/520,floor=H*.8+dropPx();
+ const q=seeds.map((e,i)=>{e.style.width=(9+Math.random()*7)*u+'px';const a=Math.random()*Math.PI*2,v=(90+Math.random()*260)*u;
+  return {e,x:W*.5,y:H*(.3+Math.random()*.35),vx:Math.cos(a)*v*1.2,vy:Math.sin(a)*v-190*u,r:Math.random()*360,vr:(Math.random()-.5)*900,floor:floor-Math.random()*8*u}});
+ const step=dt=>q.forEach(o=>{o.vy+=1100*u*dt;o.x+=o.vx*dt;o.y+=o.vy*dt;o.r+=o.vr*dt;
+  if(o.y>o.floor){o.y=o.floor;o.vy*=-.38;o.vx*=.65;o.vr*=.5;if(Math.abs(o.vy)<30*u){o.vy=0;o.vx*=.8;o.vr=0}}});
+ const paint=()=>q.forEach(o=>o.e.style.transform=`translate(${o.x}px,${o.y}px) rotate(${o.r}deg)`);
+ cancelAnimationFrame(raf);
+ if(instant){for(let i=0;i<200;i++)step(1/60);paint();return}
+ let last=performance.now(),played=0;   /* counts simulated time, so slow devices still finish the fall */
+ const run=t=>{const dt=Math.max(0,Math.min(.032,(t-last)/1000));step(dt);played+=dt;last=t;paint();if(played<3)raf=requestAnimationFrame(run)};
+ paint();raf=requestAnimationFrame(run);
+}
+function setBroke(b){
+ if(b===broke)return;broke=b;
+ anims.forEach(a=>a.cancel());anims=[];cancelAnimationFrame(raf);ch.classList.toggle('broke',b);
+ if(!b)return;
+ const instant=still.matches,d=dropPx();
+ [chl,chr].forEach((el,i)=>{const dir=i?1:-1,at=(x,y,r)=>`translate(${dir*x}%,${y}px) rotate(${dir*r}deg)`,h=ch.offsetHeight;
+  const rest=at(4,d,i?4:3);el.style.transform=rest;if(instant)return;
+  anims.push(el.animate([
+   {transform:shut[i][0]+' scale(1,.86)',offset:0,easing:'cubic-bezier(.2,.7,.4,1)'},
+   {transform:at(5,-h*.18,14),offset:.24,easing:'cubic-bezier(.55,0,1,1)'},   /* thrown apart, then gravity */
+   {transform:at(4.5,d,9),offset:.68,easing:'cubic-bezier(0,0,.4,1)'},
+   {transform:at(4.2,d-h*.11,5),offset:.83,easing:'cubic-bezier(.55,0,1,1)'},
+   {transform:rest,offset:1}],{duration:1150}))});
+ burst(instant);
+}
+function chiliUI(){
+ const on=cur==='home';ch.hidden=!on;$('#chstart').hidden=$('#chland').hidden=!on;
+ if(!on){setBroke(false);return}
+ const s=$('#chstart').getBoundingClientRect(),huge=$('.huge'),g=huge.getBoundingClientRect();
+ const w=ch.offsetWidth,h=ch.offsetHeight,max=document.documentElement.scrollHeight-innerHeight;
+ const sx=s.left+s.width/2,sy=s.top+scrollY+s.height/2;
+ const lx=g.left+g.width/2,ly=g.top+scrollY+parseFloat(getComputedStyle(huge).fontSize)*.1-h*.3;   /* bottom of the chili meets the top of the letters */
+ const from=Math.max(0,sy-innerHeight*.5),to=Math.max(from+1,Math.min(max-4,ly-innerHeight*.55));
+ const p=Math.min(1,Math.max(0,(scrollY-from)/(to-from)));
+ const fall=Math.pow(p,1.5),x=sx+(lx-sx)*p,y=sy+(ly-sy)*fall,rot=Math.sin(p*Math.PI*2)*14;
+ ch.style.transform=`translate(${x-w/2}px,${y-h/2}px) rotate(${rot}deg)`;
+ if(p>=1)setBroke(true);else if(p<.94)setBroke(false);
+}
+addEventListener('resize',()=>{setBroke(false);chiliUI()});addEventListener('load',chiliUI);
+
 /* ---------- scroll ---------- */
 const hd=$('#hd'),prog=$('#prog');
 function onScroll(){
  const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;
+ chiliUI();
  prog.style.width=(h>0?y/h*100:0)+'%';hd.classList.toggle('s',y>60);
  if(cur==='home'){const r=pt.getBoundingClientRect(),k=Math.min(1,Math.max(0,(innerHeight*.85-r.top)/(r.height+innerHeight*.35)));const c=Math.round(k*pw.length);pw.forEach((w,i)=>w.classList.toggle('on',i<c))}
 }
