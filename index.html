@@ -405,7 +405,8 @@ header.s .logo .sc{display:none}
 
 <section class="view" id="v-contact">
 <style>
-.cm{max-width:1240px;margin:0 auto;padding:80px 20px 100px}
+.cm{max-width:1240px;margin:0 auto;padding:80px 20px 30px}
+main:has(#v-contact.on)~footer .cta{padding-top:30px}
 .ctop2{text-align:center;margin-bottom:50px}
 .csplit{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:stretch}
 .mapbox{display:flex;flex-direction:column;gap:14px}
@@ -433,7 +434,7 @@ header.s .logo .sc{display:none}
 .mlinks a{color:var(--y);text-decoration:none}
 .mlinks a:hover{text-decoration:underline}
 @media(max-width:860px){.csplit{grid-template-columns:1fr;gap:36px}.smap{min-height:300px}}
-@media(max-width:480px){.cm{padding:56px 20px 80px}.cl li{grid-template-columns:1fr;gap:4px}.cl .k{padding:0}.smap{min-height:260px}}
+@media(max-width:480px){.cm{padding:56px 20px 24px}.cl li{grid-template-columns:1fr;gap:4px}.cl .k{padding:0}.smap{min-height:260px}}
 </style>
 <div class="cm">
  <div class="ctop2"><h1>Contact <span class="sc">Us</span></h1>
@@ -660,7 +661,15 @@ header.s .logo .sc{display:none}
 .fab .wa{width:60px;height:60px;justify-content:center;background:#25d366;color:#fff;position:fixed;left:18px;bottom:18px}
 .fab .wa::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:ping 2s ease-out infinite}
 .fab [hidden]{display:none}
-.fab .mn{height:50px;padding:0 20px 0 16px;background:var(--y);color:#1a1206}
+.fab .mn{height:50px;padding:0 22px;background:var(--y);color:#1a1206}
+.fab #cfab{position:fixed;left:0;right:0;bottom:18px;width:max-content;height:58px;margin-inline:auto;justify-content:center;padding:0 24px 0 9px}
+#cfab .ths{display:flex}
+#cfab .ths>*{width:40px;height:40px;border-radius:50%;border:2px solid #fff;object-fit:cover}
+#cfab .ths>*+*{margin-left:-14px}
+#cfab .ths i{position:relative;display:grid;place-items:center;background:#1a1206;color:#fff;font-style:normal;font-size:13px}
+#cfab .tx{line-height:1.2;text-align:left;white-space:nowrap}
+#cfab small{display:block;font-size:12px;font-weight:600}
+@media(max-width:600px){.fab #cfab{left:74px;right:94px;bottom:14px;height:54px;gap:6px;padding:0 10px 0 6px;font-size:13px}#cfab .ths>*{width:32px;height:32px}#cfab .ths>*+*{margin-left:-16px}#cfab small{font-size:11px}}
 @keyframes ping{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.6);opacity:0}}
 #mv{position:fixed;inset:0;z-index:80;background:#0b0b0b;display:none;flex-direction:column}
 #mv.on{display:flex}
@@ -672,7 +681,7 @@ header.s .logo .sc{display:none}
 #mv .sc2{flex:1;overflow:auto;padding:16px;display:flex;justify-content:center}
 #mv img{width:100%;max-width:1000px;height:auto;border-radius:12px;align-self:flex-start}
 #mv .hint{text-align:center;font-size:13px;color:var(--mut);padding:8px 16px 14px}
-@media(max-width:600px){.fab{right:14px;bottom:14px}.fab .wa{width:54px;height:54px;left:14px;bottom:14px}.fab .mn{height:46px;padding:0 16px 0 13px;font-size:14px}#mv .bar b{display:none}#mv .bar{justify-content:flex-end}}
+@media(max-width:600px){.fab{right:14px;bottom:14px}.fab .wa{width:54px;height:54px;left:14px;bottom:14px}.fab .mn{height:46px;padding:0 17px;font-size:14px}#mv .bar b{display:none}#mv .bar{justify-content:flex-end}}
 </style>
 <style>
 @media(max-width:700px){
@@ -691,14 +700,14 @@ header.s .logo .sc{display:none}
  .huge{margin-top:0}
  .fb{padding-block:16px 90px}
  .mh{padding:36px 0 16px}
- .cm{padding:44px 20px 70px}.ctop2{margin-bottom:30px}
+ .cm{padding:44px 20px 24px}.ctop2{margin-bottom:30px}
  #offers{padding-top:0!important}
  .hctas{flex-wrap:nowrap;gap:10px}.hctas .btn{flex:1 1 0;padding:0 12px;font-size:14.5px}.hctas .cn,.hctas .ar{display:none}
 }
 </style>
 <div class="fab">
  <button class="mn" id="cfab" data-go="cart" hidden></button>
- <button class="mn" id="mnb" aria-label="View and download the menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Menu</button>
+ <button class="mn" id="mnb" aria-label="View the menu">Menu</button>
  <a class="wa" href="https://wa.me/919500514830?text=Hi%20Hot%20Chili%2C%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener" aria-label="Order on WhatsApp"><svg width="30" height="30" viewBox="0 0 32 32" fill="#fff"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.4 14.6 14.6 0 0 0 5.6 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.4z"/></svg></a>
 </div>
 <div id="mv" role="dialog" aria-modal="true" aria-label="Hot Chili menu">
@@ -759,7 +768,7 @@ $('#dishcount').textContent=all.length+'+';
 const views=['home','menu','contact','cart'];let cur='';
 function show(v,anchor){
  if(!views.includes(v))v='home';
- if(v!==cur){$$('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));cur=v;drawCount();requestAnimationFrame(chiliUI);if(!anchor)window.scrollTo(0,0);obs()}
+ if(v!==cur){$$('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v||(v==='home'&&s.id==='v-contact')));cur=v;   /* home shows the contact section too */drawCount();requestAnimationFrame(chiliUI);if(!anchor)window.scrollTo(0,0);obs()}
  $$('.pills a').forEach(a=>a.classList.toggle('on',a.dataset.go===v));
  if(anchor){const el=document.getElementById(anchor);if(el)setTimeout(()=>el.scrollIntoView({behavior:'smooth'}),40)}
 }
@@ -863,8 +872,11 @@ const totals=()=>lines().reduce((t,l)=>({n:t.n+l.n,rs:t.rs+l.n*l.price}),{n:0,rs
 function drawCount(){
  const t=totals();
  $$('.cnt').forEach(e=>{e.textContent=t.n;e.hidden=!t.n});
- $('#mnb').hidden=$('.fab .wa').hidden=cur==='cart';
- const f=$('#cfab');f.hidden=!t.n||cur==='cart';f.textContent=`View cart · ${t.n} · Rs. ${t.rs}`;
+ $('.fab .wa').hidden=cur==='cart';
+ $('#mnb').hidden=cur==='cart';
+ const f=$('#cfab');f.hidden=!t.n||cur==='cart';
+ const d=[...new Set(lines().map(l=>l.x))];   /* one photo per dish, two at most */
+ f.innerHTML=`<span class="ths">${d.slice(0,2).map(x=>`<img src="img/${x.img}.jpg" alt="">`).join('')}${d.length>2?`<i>+${d.length-2}</i>`:''}</span><span class="tx">View cart<small>${t.n} item${t.n>1?'s':''} · Rs. ${t.rs}</small></span>`;
 }
 const ADDS=['Butter Naan','Garlic Naan','Plain Roti','Chicken Biriyani','Chicken 65','Sweet Corn Soup'];
 function drawCart(){
@@ -904,6 +916,16 @@ $('#mq').addEventListener('input',e=>{mq=e.target.value.trim().toLowerCase();dra
 /* ---------- misc ---------- */
 const now=new Date();$('#yr').textContent=now.getFullYear();
 
+
+/* popular and meal cards open the menu page on that dish's category */
+$$('#poprail .pc,#meals .off').forEach(el=>{
+ const open=()=>{const d=all.find(x=>x.n===el.querySelector('h3').textContent);
+  mcat=d?d.c:'All';mq='';$('#mq').value='';mf.clear();$$('#mfl button').forEach(x=>x.setAttribute('aria-pressed',false));
+  drawTabs();drawMenu();go('menu')};
+ el.tabIndex=0;el.style.cursor='pointer';
+ el.addEventListener('click',e=>{if(!e.target.closest('a,button'))open()});
+ el.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target===el)open()});
+});
 
 /* menu viewer */
 const mv=$('#mv');let lastF;
